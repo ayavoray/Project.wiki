@@ -6,7 +6,7 @@ ToneCheck построен по модульной микросервисной 
 
 ## Диаграмма архитектуры
 
-![HLD Diagram](./HLD.png)
+![HLD Diagram](https://github.com/ayavoray/Project/blob/55779eea4e83aa55d34b35395a222027a9a8e07e/HLD.png)
 
 ## Описание компонентов системы
 
